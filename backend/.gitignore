@@ -1,0 +1,42 @@
+# =========================
+# Node.js / Backend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+coverage/
+.npm
+.cache
+.parcel-cache
+.serverless/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Frontend / React / Next
+# =========================
+build/
+dist/
+.next/
+.nuxt/
+.pnp
+.pnp.js
+
+# =========================
+# Tooling & caches
+# =========================
+.eslintcache
+.stylelintcache
+.yarn-integrity
+
+# =========================
+# OS files
+# =========================
+.DS_Store
